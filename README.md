@@ -1,2 +1,3 @@
-# cs50-harvard
-Harvard CS50 coursework and projects
+# 🎓 CS50 HARVARD
+
+Harvard CS50 coursework and projects — Diego Jasso.
